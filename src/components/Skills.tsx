@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { education, languages, skills } from "@/lib/content";
+import { education, languages, productSkills, skills } from "@/lib/content";
 import { skillIcons } from "@/lib/skill-icons";
 import { RevealItem, SectionLabel, ease } from "./Reveal";
 
@@ -19,8 +19,28 @@ export function Skills() {
   return (
     <section id="skills" className="px-6 py-32 md:px-10 md:py-44">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="03" label="Skills" />
+        <SectionLabel index="04" label="Skills" />
 
+        <h3 className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-muted">Product</h3>
+        <motion.ul
+          className="mb-16 flex flex-wrap gap-3"
+          variants={grid}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, margin: "-10% 0px" }}
+        >
+          {productSkills.map((skill) => (
+            <motion.li
+              key={skill}
+              variants={cell}
+              className="rounded-full border border-line px-5 py-2.5 text-sm text-fg transition-colors duration-300 hover:border-accent hover:text-accent md:text-base"
+            >
+              {skill}
+            </motion.li>
+          ))}
+        </motion.ul>
+
+        <h3 className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-muted">Engineering</h3>
         <motion.ul
           className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3 lg:grid-cols-4"
           variants={grid}
