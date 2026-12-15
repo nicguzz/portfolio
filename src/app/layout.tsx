@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Nicolás Guzzetti — Product Engineer",
   description:
-    "Product engineer in Barcelona who owns features from user problem to release: scoping with product, shaping UX with design and building with React, TypeScript and Next.js.",
+    "Product engineer in Barcelona who owns features from user problem to release: scoping with product, designing the UX/UI and building with React, TypeScript and Next.js.",
   openGraph: {
     title: "Nicolás Guzzetti — Product Engineer",
     description:

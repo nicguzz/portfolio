@@ -15,7 +15,7 @@ export const profile = {
   tagline:
     "I care about what gets built, not just how. I take products from user problem to shipped feature — and I'm my team's UX/UI expert.",
   summary:
-    "I'm a product engineer: I start from the user's problem, not the ticket. For 5 years I've turned large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I propose features, shape the UX with designers, build them with backend engineers and iterate on user feedback. I'm also the team's UX/UI expert and the go-to person when colleagues need help.",
+    "I'm a product engineer: I start from the user's problem, not the ticket. For 5 years I've turned large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I propose features, design the UX and UI myself, build them with backend engineers and iterate on user feedback. I'm also the team's UX/UI expert and the go-to person when colleagues need help.",
 };
 
 export const stats = [
@@ -32,8 +32,8 @@ export const approach = [
     proof: "Pushed for dark mode at Hatchet because users kept requesting it.",
   },
   {
-    title: "Shape it with product & design",
-    body: "I propose features, scope them with product and work out the flows with designers.",
+    title: "Design it myself",
+    body: "I propose features, scope them with product, then design the flows and UI myself.",
     proof: "Proposed and scoped Hatchet's AI-assisted search and designed its filtering and tagging UX.",
   },
   {
@@ -74,7 +74,7 @@ export const experience: Job[] = [
     ],
     highlights: [
       "Proposed and scoped an AI-assisted search feature with the product team, designed its filtering and tagging UX, and iterated on it based on user feedback.",
-      "UX/UI expert of the team and go-to reference for colleagues: shaped the full application redesign with the design team (UX input, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and pushed for dark mode in response to user requests, defining its color system and rolling it out across the entire app.",
+      "UX/UI expert of the team and go-to reference for colleagues: designed the full application redesign (UX, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and pushed for dark mode in response to user requests, defining its color system and rolling it out across the entire app.",
       "Proposed a workflow that led to a partnership agreement with YouTube around YouTube BrandConnect, giving Hatchet access to custom metrics from YouTube.",
       "Turned large social media and live-streaming datasets into readable dashboards and data visualizations, built with Highcharts and Blaze in the Meteor framework.",
       "Worked with backend engineers on data delivery from MongoDB to the frontend, keeping loading times low as streaming data volumes grew.",
