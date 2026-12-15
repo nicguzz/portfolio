@@ -63,8 +63,8 @@ export function Hero() {
             transition={{ duration: 0.7, ease, delay: 0.1 }}
           >
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full motion-safe:animate-ping rounded-full bg-emerald-400 opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
+              <span className="absolute inline-flex h-full w-full motion-safe:animate-ping rounded-full bg-accent opacity-60" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
             </span>
             {profile.location} · {profile.availability}
           </motion.div>
@@ -104,6 +104,15 @@ export function Hero() {
               className="inline-flex items-center gap-2 rounded-full border border-line px-6 py-3 text-sm text-fg transition-colors hover:border-accent hover:text-accent"
             >
               Get in touch
+            </a>
+            <a
+              href={profile.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-1.5 px-2 py-3 text-sm text-muted transition-colors hover:text-accent"
+            >
+              LinkedIn
+              <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
             </a>
           </motion.div>
         </motion.div>

@@ -9,7 +9,7 @@ export const profile = {
   location: "Barcelona, Spain",
   availability: "Open to remote",
   email: "nicguzzetti@yahoo.com",
-  linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207",
+  linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207/",
   photo: "/nic.webp",
   tagline:
     "I turn large, complex datasets into clear, usable tools — from idea to release.",

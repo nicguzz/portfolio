@@ -122,9 +122,19 @@ export function Footer() {
     <footer className="border-t border-line px-6 py-8 md:px-10">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 font-mono text-xs text-subtle">
         <span>© 2026 {profile.name}</span>
-        <a href="#top" className="transition-colors hover:text-fg">
-          Back to top ↑
-        </a>
+        <div className="flex items-center gap-6">
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors hover:text-accent"
+          >
+            LinkedIn ↗
+          </a>
+          <a href="#top" className="transition-colors hover:text-fg">
+            Back to top ↑
+          </a>
+        </div>
       </div>
     </footer>
   );
