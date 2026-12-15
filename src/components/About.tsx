@@ -55,7 +55,7 @@ export function About() {
         <div className="mt-20 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.1} className="bg-bg p-8">
-              <div className="text-5xl font-semibold tracking-tight">{s.value}</div>
+              <div className="text-3xl font-semibold tracking-tight md:text-4xl">{s.value}</div>
               <div className="mt-2 text-sm text-muted">{s.label}</div>
             </Reveal>
           ))}

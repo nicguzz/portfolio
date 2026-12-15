@@ -12,18 +12,42 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207/",
   photo: "/nic.webp",
   tagline:
-    "I turn large, complex datasets into clear, usable tools — and I'm my team's UX/UI expert.",
+    "I care about what gets built, not just how. I take products from user problem to shipped feature — and I'm my team's UX/UI expert.",
   summary:
-    "Product engineer with 5 years of experience turning large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I'm the team's UX/UI expert and the go-to person when colleagues need help. I take features from idea to release: proposing them, shaping the UX with designers and building them with backend engineers.",
+    "I'm a product engineer: I start from the user's problem, not the ticket. For 5 years I've turned large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I propose features, shape the UX with designers, build them with backend engineers and iterate on user feedback. I'm also the team's UX/UI expert and the go-to person when colleagues need help.",
 };
 
 export const stats = [
-  { value: "5", label: "Years of experience" },
-  { value: "2", label: "Data products shipped on" },
-  { value: "4", label: "Languages spoken" },
+  { value: "5 yrs", label: "Building data-heavy products" },
+  { value: "Idea → Release", label: "Features owned end to end" },
+  { value: "UX/UI", label: "The team's go-to reference" },
 ];
 
-export const contactHeadline = ["Let's turn", "your data into", "something clear."];
+/** "How I work": each pillar is backed by a real example from the CV. */
+export const approach = [
+  {
+    title: "Start from the user",
+    body: "I look at what users ask for and where they get stuck before writing code.",
+    proof: "Pushed for dark mode at Hatchet because users kept requesting it.",
+  },
+  {
+    title: "Shape it with product & design",
+    body: "I propose features, scope them with product and work out the flows with designers.",
+    proof: "Proposed and scoped Hatchet's AI-assisted search and designed its filtering and tagging UX.",
+  },
+  {
+    title: "Build it end to end",
+    body: "I weigh technical trade-offs, plan the rollout and ship with backend engineers.",
+    proof: "Planned the frontend rollout of Hatchet's full application redesign.",
+  },
+  {
+    title: "Iterate & raise the bar",
+    body: "I ship, listen to feedback and improve, and I build components that keep the product consistent.",
+    proof: "Iterated on AI search from user feedback; built reusable components across the app.",
+  },
+];
+
+export const contactHeadline = ["Let's build", "products people", "actually use."];
 
 export type Role = {
   title: string;
@@ -48,10 +72,10 @@ export const experience: Job[] = [
       { title: "Frontend Developer", period: "2023 — Nov 2026" },
     ],
     highlights: [
-      "UX/UI expert of the team and go-to reference for colleagues: shaped the full application redesign with the design team (UX input, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and implemented dark mode across the entire app.",
-      "Proposed a workflow that led to a partnership agreement with YouTube around YouTube BrandConnect, giving Hatchet access to custom metrics from YouTube.",
       "Proposed and scoped an AI-assisted search feature with the product team, designed its filtering and tagging UX, and iterated on it based on user feedback.",
-      "Built dashboards and data visualizations with Highcharts that turn large social media and live-streaming datasets into readable charts, using Blaze in the Meteor framework.",
+      "UX/UI expert of the team and go-to reference for colleagues: shaped the full application redesign with the design team (UX input, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and pushed for dark mode in response to user requests, defining its color system and rolling it out across the entire app.",
+      "Proposed a workflow that led to a partnership agreement with YouTube around YouTube BrandConnect, giving Hatchet access to custom metrics from YouTube.",
+      "Turned large social media and live-streaming datasets into readable dashboards and data visualizations, built with Highcharts and Blaze in the Meteor framework.",
       "Worked with backend engineers on data delivery from MongoDB to the frontend, keeping loading times low as streaming data volumes grew.",
       "Used Claude Code daily to prototype features quickly, debug and review code, and refactor existing code, working in Scrum sprints with Jira, Confluence and Git.",
     ],
@@ -66,6 +90,18 @@ export const experience: Job[] = [
       "Built a responsive React admin dashboard on a Symfony (PHP) REST API.",
     ],
   },
+];
+
+/** Product skills, each backed by the experience above (no icons). */
+export const productSkills = [
+  "Feature scoping",
+  "UX/UI design",
+  "User feedback & iteration",
+  "Design systems & components",
+  "Data visualization",
+  "Cross-functional collaboration",
+  "Technical trade-offs",
+  "Rollout planning",
 ];
 
 export const skills = [
@@ -106,6 +142,7 @@ export const languages = [
 
 export const navLinks = [
   { href: "#about", label: "About" },
+  { href: "#approach", label: "Approach" },
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
