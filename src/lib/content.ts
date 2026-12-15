@@ -10,6 +10,7 @@ export const profile = {
   availability: "Open to remote",
   email: "nicguzzetti@yahoo.com",
   linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207/",
+  github: "https://github.com/nicguzz",
   photo: "/nic.webp",
   tagline:
     "I care about what gets built, not just how. I take products from user problem to shipped feature — and I'm my team's UX/UI expert.",

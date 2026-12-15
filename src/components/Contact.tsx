@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useMotionValue, useSpring } from "motion/react";
 import { contactHeadline, profile } from "@/lib/content";
-import { LinkedInIcon } from "./icons";
+import { GitHubIcon, LinkedInIcon } from "./icons";
 import { Reveal, SectionLabel, ease } from "./Reveal";
 
 /** A button that drifts toward the cursor while hovered. */
@@ -53,7 +53,7 @@ export function Contact() {
         className="pointer-events-none absolute bottom-0 left-1/2 h-[400px] w-[700px] -translate-x-1/2 translate-y-1/2 rounded-full bg-accent/10 blur-[120px]"
       />
       <div className="relative mx-auto max-w-6xl">
-        <SectionLabel index="05" label="Contact" />
+        <SectionLabel index="06" label="Contact" />
 
         <h2 className="text-[clamp(2.5rem,8vw,6.5rem)] font-semibold leading-[0.95] tracking-[-0.04em]">
           {contactHeadline.map((line, i) => (
@@ -109,6 +109,17 @@ export function Contact() {
             LinkedIn
             <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
           </a>
+
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="group inline-flex items-center gap-2 rounded-full border border-line px-6 py-4 text-sm text-muted transition-colors hover:border-accent hover:text-fg"
+          >
+            <GitHubIcon className="h-4 w-4 transition-colors group-hover:text-accent" />
+            GitHub
+            <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+          </a>
         </Reveal>
 
         <Reveal delay={0.4} className="mt-10 text-sm text-muted">
@@ -133,6 +144,15 @@ export function Footer() {
           >
             <LinkedInIcon className="h-3.5 w-3.5" />
             LinkedIn ↗
+          </a>
+          <a
+            href={profile.github}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+          >
+            <GitHubIcon className="h-3.5 w-3.5" />
+            GitHub ↗
           </a>
           <a href="#top" className="transition-colors hover:text-fg">
             Back to top ↑

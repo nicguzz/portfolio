@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 import { profile } from "@/lib/content";
 import { DataLine, lastPoint } from "./DataLine";
-import { LinkedInIcon } from "./icons";
+import { GitHubIcon, LinkedInIcon } from "./icons";
 import { ease } from "./Reveal";
 
 /** Splits a word into letters that rise out of a mask one after another. */
@@ -114,6 +114,16 @@ export function Hero() {
             >
               <LinkedInIcon />
               LinkedIn
+              <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+            </a>
+            <a
+              href={profile.github}
+              target="_blank"
+              rel="noreferrer"
+              className="group inline-flex items-center gap-2 px-2 py-3 text-sm text-muted transition-colors hover:text-accent"
+            >
+              <GitHubIcon />
+              GitHub
               <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
             </a>
           </motion.div>
