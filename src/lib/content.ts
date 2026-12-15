@@ -49,6 +49,7 @@ export const experience: Job[] = [
     ],
     highlights: [
       "UX/UI expert of the team and go-to reference for colleagues: shaped the full application redesign with the design team (UX input, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and implemented dark mode across the entire app.",
+      "Proposed a workflow that led to a partnership agreement with YouTube around YouTube BrandConnect, giving Hatchet access to custom metrics from YouTube.",
       "Proposed and scoped an AI-assisted search feature with the product team, designed its filtering and tagging UX, and iterated on it based on user feedback.",
       "Built dashboards and data visualizations with Highcharts that turn large social media and live-streaming datasets into readable charts, using Blaze in the Meteor framework.",
       "Worked with backend engineers on data delivery from MongoDB to the frontend, keeping loading times low as streaming data volumes grew.",
