@@ -36,7 +36,9 @@ export function Approach() {
             <motion.li
               key={step.title}
               variants={item}
-              className="group relative flex flex-col bg-bg p-7 md:p-8"
+              // Subgrid: every card shares the same 4 row tracks (number, title,
+              // body, "In practice"), so the dividers line up across cards.
+              className="group relative row-span-4 grid grid-rows-subgrid gap-y-0 bg-bg p-7 md:p-8"
             >
               {/* Progress bar that fills step by step */}
               <motion.span
@@ -50,7 +52,7 @@ export function Approach() {
               <span className="font-mono text-xs text-accent">0{i + 1}</span>
               <h3 className="mt-6 text-xl font-semibold tracking-tight">{step.title}</h3>
               <p className="mb-8 mt-3 leading-relaxed text-muted">{step.body}</p>
-              <p className="mt-auto border-t border-line pt-5 text-sm leading-relaxed text-subtle transition-colors duration-300 group-hover:text-muted">
+              <p className="border-t border-line pt-5 text-sm leading-relaxed text-subtle transition-colors duration-300 group-hover:text-muted">
                 <span className="mb-1 block font-mono text-[10px] uppercase tracking-[0.2em] text-accent/80">
                   In practice
                 </span>
