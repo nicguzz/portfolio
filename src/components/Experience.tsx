@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { experience } from "@/lib/content";
+import { HatchetLogo } from "./HatchetLogo";
 import { Reveal, RevealItem, SectionLabel } from "./Reveal";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
@@ -75,7 +76,14 @@ export function Experience() {
                         rel="noreferrer"
                         className="group inline-flex items-center gap-2 transition-colors hover:text-accent"
                       >
-                        {job.company}
+                        {job.logo === "hatchet" ? (
+                          <>
+                            <HatchetLogo className="h-8 w-auto text-fg md:h-9 transition-opacity group-hover:opacity-80" />
+                            <span className="sr-only">{job.company}</span>
+                          </>
+                        ) : (
+                          job.company
+                        )}
                         <span className="text-base text-subtle transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent">
                           ↗
                         </span>

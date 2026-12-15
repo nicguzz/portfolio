@@ -59,6 +59,8 @@ export type Role = {
 export type Job = {
   company: string;
   url?: string;
+  /** Company logo shown instead of the name (see Experience.tsx). */
+  logo?: "hatchet";
   description: string;
   roles: Role[];
   highlights: string[];
@@ -68,6 +70,7 @@ export const experience: Job[] = [
   {
     company: "Hatchet",
     url: "https://hatchet.gg",
+    logo: "hatchet",
     description: "Analytics platform for gaming, social media and live streaming",
     roles: [
       { title: "Product Engineer", period: "Nov 2026 — Present" },
