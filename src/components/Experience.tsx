@@ -53,7 +53,7 @@ export function Experience() {
   return (
     <section id="experience" className="px-6 py-32 md:px-10 md:py-44">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="02" label="Experience" />
+        <SectionLabel index="03" label="Experience" />
 
         <div ref={ref} className="relative">
           {/* Timeline track + fill */}

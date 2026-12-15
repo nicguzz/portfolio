@@ -53,7 +53,7 @@ export function Contact() {
         className="pointer-events-none absolute bottom-0 left-1/2 h-[400px] w-[700px] -translate-x-1/2 translate-y-1/2 rounded-full bg-accent/10 blur-[120px]"
       />
       <div className="relative mx-auto max-w-6xl">
-        <SectionLabel index="04" label="Contact" />
+        <SectionLabel index="05" label="Contact" />
 
         <h2 className="text-[clamp(2.5rem,8vw,6.5rem)] font-semibold leading-[0.95] tracking-[-0.04em]">
           {contactHeadline.map((line, i) => (

@@ -1,4 +1,5 @@
 import { About } from "@/components/About";
+import { Approach } from "@/components/Approach";
 import { Contact, Footer } from "@/components/Contact";
 import { CursorGlow } from "@/components/CursorGlow";
 import { Experience } from "@/components/Experience";
@@ -14,6 +15,7 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <Approach />
         <Experience />
         <Skills />
         <Contact />
