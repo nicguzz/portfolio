@@ -38,7 +38,7 @@ export function Nav() {
         </a>
         <ul className="flex items-center gap-5 text-sm text-muted md:gap-8">
           {navLinks.map((link) => (
-            <li key={link.href} className="hidden sm:block">
+            <li key={link.href} className="hidden md:block">
               <a
                 href={link.href}
                 className="group relative transition-colors hover:text-fg"

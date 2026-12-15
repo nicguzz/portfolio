@@ -19,7 +19,7 @@ export function Skills() {
   return (
     <section id="skills" className="px-6 py-32 md:px-10 md:py-44">
       <div className="mx-auto max-w-6xl">
-        <SectionLabel index="04" label="Skills" />
+        <SectionLabel index="05" label="Skills" />
 
         <h3 className="mb-6 font-mono text-xs uppercase tracking-[0.2em] text-muted">Product</h3>
         <motion.ul

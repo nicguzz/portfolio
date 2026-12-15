@@ -93,6 +93,37 @@ export const experience: Job[] = [
   },
 ];
 
+export type Project = {
+  name: string;
+  tagline: string;
+  status: string;
+  problem: string;
+  daily: string;
+  decisions: string[];
+  stack: string[];
+  /** Only set when the repo or app is public. */
+  url?: string;
+};
+
+export const projects: Project[] = [
+  {
+    name: "BillNest",
+    tagline: "A household bill manager for multiple homes.",
+    status: "Personal project · in daily use",
+    problem:
+      "Household bills for more than one home end up scattered across emails, PDFs and supplier portals. It's hard to see what's still unpaid, what's overdue and how much each home really costs per month.",
+    daily:
+      "I use it every day to keep my household bills in one place: I log each bill when it arrives and check the dashboard to see what's due, what's overdue and where the money goes by month and category.",
+    decisions: [
+      "Money stored as integer minor units, never floating point, and currencies are never mixed in totals.",
+      "AI document extraction is planned as a draft that needs my approval: AI output never writes to financial records directly.",
+      "Invite-only sign-in and server-side authorization on every home.",
+      "Shipped in small milestones with CI for linting, types, tests, migrations and builds.",
+    ],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Supabase Auth", "Tailwind", "shadcn/ui", "Recharts", "Zod", "Vitest", "Bun"],
+  },
+];
+
 /** Product skills, each backed by the experience above (no icons). */
 export const productSkills = [
   "Feature scoping",
@@ -145,6 +176,7 @@ export const navLinks = [
   { href: "#about", label: "About" },
   { href: "#approach", label: "Approach" },
   { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#contact", label: "Contact" },
 ];
