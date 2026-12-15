@@ -143,15 +143,15 @@ export function Contact() {
 
 export function Footer() {
   return (
-    <footer className="border-t border-line px-6 py-8 md:px-10">
+    <footer className="border-t border-line px-6 py-5 md:px-10">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 font-mono text-xs text-subtle">
         <span>© 2026 {profile.name}</span>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div className="flex flex-wrap items-center gap-x-6">
           <a
             href={profile.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
+            className="inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
           >
             <LinkedInIcon className="h-3.5 w-3.5" />
             LinkedIn ↗
@@ -160,7 +160,7 @@ export function Footer() {
             href={profile.github}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
+            className="inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
           >
             <GitHubIcon className="h-3.5 w-3.5" />
             GitHub ↗
@@ -169,12 +169,12 @@ export function Footer() {
             href={profile.cv}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
+            className="inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
           >
             <DocumentIcon className="h-3.5 w-3.5" />
             CV ↗
           </a>
-          <a href="#top" className="whitespace-nowrap transition-colors hover:text-fg">
+          <a href="#top" className="inline-flex min-h-11 items-center whitespace-nowrap transition-colors hover:text-fg">
             Back to top ↑
           </a>
         </div>

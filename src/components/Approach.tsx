@@ -53,7 +53,7 @@ export function Approach() {
               <h3 className="mt-6 text-xl font-semibold tracking-tight">{step.title}</h3>
               <p className="mb-8 mt-3 leading-relaxed text-muted">{step.body}</p>
               <p className="border-t border-line pt-5 text-sm leading-relaxed text-subtle transition-colors duration-300 group-hover:text-muted">
-                <span className="mb-1 block font-mono text-[10px] uppercase tracking-[0.2em] text-accent/80">
+                <span className="mb-1 block font-mono text-[11px] uppercase tracking-[0.2em] text-accent/80">
                   In practice
                 </span>
                 {step.proof}

@@ -44,7 +44,7 @@ export function Hero() {
     <section
       id="top"
       ref={ref}
-      className="relative flex min-h-svh flex-col justify-center overflow-hidden px-6 pb-40 pt-32 md:px-10"
+      className="relative flex min-h-svh flex-col justify-center overflow-hidden px-6 pb-40 pt-32 md:px-10 short:pb-28 short:pt-24"
     >
       {/* Soft accent glow */}
       <motion.div
@@ -58,7 +58,7 @@ export function Hero() {
       <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-10 md:grid-cols-[1fr_auto] md:gap-16">
         <motion.div style={{ y: contentY, opacity: contentOpacity }}>
           <motion.div
-            className="mb-8 inline-flex items-center gap-2.5 rounded-full border border-line bg-bg-elevated/60 px-3.5 py-1.5 text-xs text-muted backdrop-blur"
+            className="mb-8 inline-flex items-center gap-2.5 short:mb-4 rounded-full border border-line bg-bg-elevated/60 px-3.5 py-1.5 text-xs text-muted backdrop-blur"
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease, delay: 0.1 }}
@@ -70,7 +70,7 @@ export function Hero() {
             {profile.location} · {profile.availability}
           </motion.div>
 
-          <h1 className="text-[clamp(3rem,11vw,8.5rem)] font-semibold leading-[0.92] tracking-[-0.045em]">
+          <h1 className="text-[clamp(3rem,11vw,8.5rem)] font-semibold leading-[0.92] tracking-[-0.045em] short:text-[clamp(2.5rem,7vw,4.5rem)]">
             <SplitWord text={profile.firstName} delay={0.2} />
             <br />
             <span className="text-muted">
@@ -79,7 +79,7 @@ export function Hero() {
           </h1>
 
           <motion.p
-            className="mt-8 max-w-xl text-lg leading-relaxed text-muted md:text-xl"
+            className="mt-8 max-w-xl text-lg leading-relaxed text-muted md:text-xl short:mt-4 short:text-base"
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease, delay: 0.9 }}
@@ -88,7 +88,7 @@ export function Hero() {
           </motion.p>
 
           <motion.div
-            className="mt-10 flex flex-wrap items-center gap-4"
+            className="mt-10 flex flex-wrap items-center gap-4 short:mt-5"
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease, delay: 1.05 }}
@@ -141,7 +141,7 @@ export function Hero() {
 
         <motion.div
           style={{ y: photoY }}
-          className="relative order-first ml-4 mt-4 w-28 md:order-none md:m-0 md:w-72 lg:w-80"
+          className="relative order-first ml-4 mt-4 w-28 md:order-none md:m-0 md:w-72 lg:w-80 short:md:w-44"
           initial={{ opacity: 0, scale: 0.85, filter: "blur(12px)" }}
           animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
           transition={{ duration: 1.2, ease, delay: 0.4 }}
@@ -169,7 +169,7 @@ export function Hero() {
       {/* Data line across the bottom of the hero */}
       <motion.div
         style={{ y: chartY }}
-        className="pointer-events-none absolute inset-x-0 bottom-16 z-0 h-32 md:h-56"
+        className="pointer-events-none absolute inset-x-0 bottom-16 z-0 h-32 md:h-56 short:bottom-4 short:h-20 short:md:h-24"
       >
         <DataLine delay={0.8} />
         <motion.span
@@ -185,7 +185,7 @@ export function Hero() {
       {/* Scroll cue */}
       <motion.div
         aria-hidden="true"
-        className="absolute bottom-6 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-subtle"
+        className="absolute bottom-6 left-1/2 flex -translate-x-1/2 short:hidden flex-col items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-subtle"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2.4, duration: 1 }}

@@ -3,6 +3,9 @@
 
 @custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
 
+/* Phones in landscape: wide but very short screens */
+@custom-variant short (@media (max-height: 520px) and (orientation: landscape));
+
 /* Dark is the default theme; light is opt-in via the nav toggle. */
 :root,
 :root[data-theme="dark"] {
