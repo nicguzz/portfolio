@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useMotionValue, useSpring } from "motion/react";
 import { contactHeadline, profile } from "@/lib/content";
+import { LinkedInIcon } from "./icons";
 import { Reveal, SectionLabel, ease } from "./Reveal";
 
 /** A button that drifts toward the cursor while hovered. */
@@ -104,6 +105,7 @@ export function Contact() {
             rel="noreferrer"
             className="group inline-flex items-center gap-2 rounded-full border border-line px-6 py-4 text-sm text-muted transition-colors hover:border-accent hover:text-fg"
           >
+            <LinkedInIcon className="h-4 w-4 transition-colors group-hover:text-accent" />
             LinkedIn
             <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
           </a>
@@ -127,8 +129,9 @@ export function Footer() {
             href={profile.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="transition-colors hover:text-accent"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
           >
+            <LinkedInIcon className="h-3.5 w-3.5" />
             LinkedIn ↗
           </a>
           <a href="#top" className="transition-colors hover:text-fg">
