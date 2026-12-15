@@ -27,14 +27,14 @@ const brand = (icon: { path: string; hex: string }, color?: string): SkillIcon =
 // Highcharts is not in simple-icons, so it gets a generic line-chart glyph.
 const chartIcon: SkillIcon = {
   path: "M3 3h2v16h16v2H3V3Zm16.3 3.3 1.4 1.4-6.2 6.2-3.5-3.5-3.8 3.8-1.4-1.4 5.2-5.2 3.5 3.5 4.8-4.8Z",
-  color: "#b4f03c",
+  color: "var(--accent)",
 };
 
 export const skillIcons: Record<string, SkillIcon> = {
   JavaScript: brand(siJavascript),
   TypeScript: brand(siTypescript),
   React: brand(siReact),
-  "Next.js": brand(siNextdotjs, "#ededee"),
+  "Next.js": brand(siNextdotjs, "var(--fg)"),
   "Blaze (Meteor)": brand(siMeteor),
   MongoDB: brand(siMongodb),
   MySQL: brand(siMysql, "#5d93c2"),

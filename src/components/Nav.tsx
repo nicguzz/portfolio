@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, useMotionValueEvent, useScroll } from "motion/react";
 import { navLinks, profile } from "@/lib/content";
 import { ease } from "./Reveal";
+import { ThemeToggle } from "./ThemeToggle";
 
 /** Fixed top bar that hides while scrolling down and returns on scroll up. */
 export function Nav() {
@@ -48,6 +49,9 @@ export function Nav() {
               </a>
             </li>
           ))}
+          <li>
+            <ThemeToggle />
+          </li>
           <li>
             <a
               href={`mailto:${profile.email}`}

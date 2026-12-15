@@ -1,7 +1,11 @@
 @import "tailwindcss";
 @import "lenis/dist/lenis.css";
 
-:root {
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+/* Dark is the default theme; light is opt-in via the nav toggle. */
+:root,
+:root[data-theme="dark"] {
   --bg: #0a0a0b;
   --bg-elevated: #121214;
   --fg: #ededee;
@@ -10,6 +14,25 @@
   --line: #222226;
   --accent: #b4f03c;
   color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f7f7f4;
+  --bg-elevated: #ffffff;
+  --fg: #111113;
+  --muted: #5c5c66;
+  --subtle: #9b9ba3;
+  --line: #e2e2de;
+  /* Darker lime so accent text stays readable on a light background */
+  --accent: #4a7f0a;
+  color-scheme: light;
+}
+
+/* Theme switch: the new theme is revealed by a circle (see ThemeToggle) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }
 
 @theme inline {
