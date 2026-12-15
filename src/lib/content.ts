@@ -11,6 +11,7 @@ export const profile = {
   email: "nicguzzetti@yahoo.com",
   linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207/",
   github: "https://github.com/nicguzz",
+  cv: "https://mega.nz/file/EZtwUSSD#9zySwyrm6EOxqh9MZDdAIVKI22hOwnVo4EBQd1tf96s",
   photo: "/nic.webp",
   tagline:
     "I care about what gets built, not just how. I take products from user problem to shipped feature — and I'm my team's UX/UI expert.",

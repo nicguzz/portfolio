@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useMotionValue, useSpring } from "motion/react";
 import { contactHeadline, profile } from "@/lib/content";
-import { GitHubIcon, LinkedInIcon } from "./icons";
+import { DocumentIcon, GitHubIcon, LinkedInIcon } from "./icons";
 import { Reveal, SectionLabel, ease } from "./Reveal";
 
 /** A button that drifts toward the cursor while hovered. */
@@ -120,6 +120,17 @@ export function Contact() {
             GitHub
             <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
           </a>
+
+          <a
+            href={profile.cv}
+            target="_blank"
+            rel="noreferrer"
+            className="group inline-flex items-center gap-2 rounded-full border border-line px-6 py-4 text-sm text-muted transition-colors hover:border-accent hover:text-fg"
+          >
+            <DocumentIcon className="h-4 w-4 transition-colors group-hover:text-accent" />
+            View CV
+            <span className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>
+          </a>
         </Reveal>
 
         <Reveal delay={0.4} className="mt-10 text-sm text-muted">
@@ -135,12 +146,12 @@ export function Footer() {
     <footer className="border-t border-line px-6 py-8 md:px-10">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 font-mono text-xs text-subtle">
         <span>© 2026 {profile.name}</span>
-        <div className="flex items-center gap-6">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <a
             href={profile.linkedin}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
           >
             <LinkedInIcon className="h-3.5 w-3.5" />
             LinkedIn ↗
@@ -149,12 +160,21 @@ export function Footer() {
             href={profile.github}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 transition-colors hover:text-accent"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
           >
             <GitHubIcon className="h-3.5 w-3.5" />
             GitHub ↗
           </a>
-          <a href="#top" className="transition-colors hover:text-fg">
+          <a
+            href={profile.cv}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap transition-colors hover:text-accent"
+          >
+            <DocumentIcon className="h-3.5 w-3.5" />
+            CV ↗
+          </a>
+          <a href="#top" className="whitespace-nowrap transition-colors hover:text-fg">
             Back to top ↑
           </a>
         </div>
