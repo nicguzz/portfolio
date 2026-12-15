@@ -12,9 +12,9 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/nicolas-guzzetti-712797207/",
   photo: "/nic.webp",
   tagline:
-    "I turn large, complex datasets into clear, usable tools — from idea to release.",
+    "I turn large, complex datasets into clear, usable tools — and I'm my team's UX/UI expert.",
   summary:
-    "Product engineer with 5 years of experience turning large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I take features from idea to release: proposing them, shaping the UX with designers and building them with backend engineers.",
+    "Product engineer with 5 years of experience turning large, complex datasets into clear, usable tools, from livestreaming analytics to hotel revenue management. I'm the team's UX/UI expert and the go-to person when colleagues need help. I take features from idea to release: proposing them, shaping the UX with designers and building them with backend engineers.",
 };
 
 export const stats = [
@@ -48,9 +48,8 @@ export const experience: Job[] = [
       { title: "Frontend Developer", period: "2023 — Nov 2026" },
     ],
     highlights: [
+      "UX/UI expert of the team and go-to reference for colleagues: shaped the full application redesign with the design team (UX input, flow changes, technical trade-offs and frontend rollout planning), built reusable components to improve consistency across the app, and implemented dark mode across the entire app.",
       "Proposed and scoped an AI-assisted search feature with the product team, designed its filtering and tagging UX, and iterated on it based on user feedback.",
-      "Shaped the full application redesign with the design team: gave UX input, proposed flow changes, flagged technical trade-offs and planned the frontend rollout.",
-      "Pushed for dark mode in response to user requests, defined its color system and led the rollout across the entire application.",
       "Built dashboards and data visualizations with Highcharts that turn large social media and live-streaming datasets into readable charts, using Blaze in the Meteor framework.",
       "Worked with backend engineers on data delivery from MongoDB to the frontend, keeping loading times low as streaming data volumes grew.",
       "Used Claude Code daily to prototype features quickly, debug and review code, and refactor existing code, working in Scrum sprints with Jira, Confluence and Git.",
